@@ -17,4 +17,4 @@ class CounterModel extends ChangeNotifier {
 
 //ipdate extends changenotifier membutuhkan import 
 //package:flutter/material.dart dan 
-//notifyListeners digunakan untuk merender ulang UI
+//notifyListeners digunakan untuk merender ulang UI.
