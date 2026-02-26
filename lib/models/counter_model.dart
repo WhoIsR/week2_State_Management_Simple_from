@@ -8,6 +8,11 @@ class CounterModel extends ChangeNotifier {
     _angka++;
     notifyListeners();
   }
+
+  void decrement() {
+    _angka--;
+    notifyListeners();
+  }
 }
 
 //ipdate extends changenotifier membutuhkan import 

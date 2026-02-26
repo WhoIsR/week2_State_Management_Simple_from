@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:stateman/models/counter_model.dart';
 import 'views/home_page.dart';
 import 'package:provider/provider.dart';
 
